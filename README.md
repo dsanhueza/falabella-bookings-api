@@ -83,9 +83,9 @@ GET /health
 
 Se incluye una colección Postman con todos los endpoints del proyecto.
 
-Variable utilizada:
+Variable de entorno utilizada en postman:
 
-host = http://localhost:3000
+{{host}} = http://localhost:3000
 
 ## Datos de prueba
 

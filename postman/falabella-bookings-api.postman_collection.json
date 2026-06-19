@@ -1,0 +1,194 @@
+{
+  "info": {
+    "_postman_id": "e382faa1-226e-46ec-a920-675cf59b9097",
+    "name": "falabella-bookings-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "16412909",
+    "_collection_link": "https://go.postman.co/collection/16412909-e382faa1-226e-46ec-a920-675cf59b9097?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "new-booking",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"bookingCode\": \"BOOK-003\",\r\n  \"taxId\": \"12345678-1\",\r\n  \"issueDate\": \"2026-06-10\",\r\n  \"expirationDate\": \"2026-07-15\",\r\n  \"currency\": \"CLP\",\r\n  \"incotermCode\": \"FOB\",\r\n  \"freightMode\": \"ROAD\",\r\n  \"originCountry\": \"Argentina\",\r\n  \"destinationCountry\": \"Chile\",\r\n  \"fobValue\": 11000,\r\n  \"items\": [\r\n    {\r\n      \"sku\": \"SKU-002\",\r\n      \"description\": \"Mouse Logitech g502\",\r\n      \"quantity\": 5,\r\n      \"unitPrice\": 109990\r\n    }\r\n  ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/bookings",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "bookings"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "booking-by-id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{host}}/api/bookings/5",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "bookings",
+            "5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "booking-by-id",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"issueDate\": \"2026-06-14\",\r\n  \"expirationDate\": \"2026-07-21\",\r\n  \"currency\": \"CLP\",\r\n  \"fobValue\": 12000\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/bookings/5",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "bookings",
+            "5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "booking-status",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"status\": \"CONFIRMED\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{host}}/api/bookings/5/status",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "bookings",
+            "5",
+            "status"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "booking-by-id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{host}}/api/bookings/5",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "bookings",
+            "5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "booking-by-query",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{host}}/api/bookings?taxId=12345678-1&status=CONFIRMED&freightMode=AIR&bookingCode=BOOK-001&dateFrom=2026-01-01&dateTo=2026-12-31",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "api",
+            "bookings"
+          ],
+          "query": [
+            {
+              "key": "taxId",
+              "value": "12345678-1"
+            },
+            {
+              "key": "status",
+              "value": "CONFIRMED"
+            },
+            {
+              "key": "freightMode",
+              "value": "AIR"
+            },
+            {
+              "key": "bookingCode",
+              "value": "BOOK-001"
+            },
+            {
+              "key": "dateFrom",
+              "value": "2026-01-01"
+            },
+            {
+              "key": "dateTo",
+              "value": "2026-12-31"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{host}}/health",
+          "host": [
+            "{{host}}"
+          ],
+          "path": [
+            "health"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
