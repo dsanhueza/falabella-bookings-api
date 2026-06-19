@@ -12,24 +12,24 @@ API REST desarrollada con NestJS, TypeORM y PostgreSQL para la gestión de Booki
 
 ## Tecnologías
 
-NestJS 11
-TypeScript
-PostgreSQL
-TypeORM
-Jest
-Docker
-Variables de entorno
+- NestJS 11
+- TypeScript
+- PostgreSQL
+- TypeORM
+- Jest
+- Docker
+- Variables de entorno
 
 ## Configurar Proyecto
 
 Crear un archivo .env en la raíz del proyecto:
 
-PORT=3000
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=bookings_db
-DB_USER=postgres
-DB_PASSWORD=admin
+- PORT=3000
+- DB_HOST=localhost
+- DB_PORT=5432
+- DB_NAME=bookings_db
+- DB_USER=postgres
+- DB_PASSWORD=admin
 
 ## Instalación
 
@@ -72,12 +72,12 @@ GET /health
 
 ## Endpoints
 
-POST   /api/bookings
-GET    /api/bookings
-GET    /api/bookings/:id
-PATCH  /api/bookings/:id
-PATCH  /api/bookings/:id/status
-DELETE /api/bookings/:id
+- POST   /api/bookings
+- GET    /api/bookings
+- GET    /api/bookings/:id
+- PATCH  /api/bookings/:id
+- PATCH  /api/bookings/:id/status
+- DELETE /api/bookings/:id
 
 ## Postman
 
