@@ -44,7 +44,7 @@ export class BookingPolicy {
   }
 
   validDates(issueDate: string, expirationDate: string): void {
-    if (issueDate >= expirationDate) {
+    if (issueDate > expirationDate) {
       throw new BadRequestException(
         'la fecha de emisión debe ser menor o igual a la fecha de expiración.',
       );

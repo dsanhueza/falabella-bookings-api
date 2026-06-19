@@ -1,4 +1,4 @@
-import { BookingRequestEntity } from 'src/modules/booking/entities/booking-request.entity';
+import { BookingRequestEntity } from '../../booking/entities/booking-request.entity';
 import { Column, Entity, OneToMany, PrimaryGeneratedColumn } from 'typeorm';
 
 @Entity('supplier')

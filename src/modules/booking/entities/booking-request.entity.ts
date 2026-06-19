@@ -9,7 +9,7 @@ import {
 } from 'typeorm';
 import { IncotermCode } from '../enums/incoterm-code.enum';
 import { BookingStatus } from '../enums/booking-status.enum';
-import { SupplierEntity } from 'src/modules/supplier/entities/supplier.entity';
+import { SupplierEntity } from '../../supplier/entities/supplier.entity';
 import { BookingItemEntity } from './booking-item.entity';
 import { FreightMode } from '../enums/freight-mode.enum';
 

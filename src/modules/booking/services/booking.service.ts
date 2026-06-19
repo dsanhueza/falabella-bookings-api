@@ -1,5 +1,5 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
-import { SupplierService } from 'src/modules/supplier/services/supplier.service';
+import { SupplierService } from '../../supplier/services/supplier.service';
 import { BookingFiltersDto } from '../dto/booking-filters.dto';
 import { ChangeBookingStatusDto } from '../dto/change-booking-status.dto';
 import { CreateBookingDto } from '../dto/create-booking.dto';
